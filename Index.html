@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MobilHome Market France</title>
+
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f6f7fb;
+color: #222;
+}
+
+/* HEADER */
+header {
+background: linear-gradient(135deg, #0f2d4a, #1e5a8a);
+color: white;
+text-align: center;
+padding: 60px 20px;
+}
+
+header h1 {
+margin: 0;
+font-size: 38px;
+}
+
+header p {
+margin-top: 10px;
+opacity: 0.9;
+}
+
+.btn {
+display: inline-block;
+margin-top: 15px;
+padding: 12px 18px;
+background: #ffb400;
+color: black;
+font-weight: bold;
+border-radius: 8px;
+text-decoration: none;
+}
+
+/* SECTION */
+.section {
+max-width: 1100px;
+margin: auto;
+padding: 40px 20px;
+}
+
+.section h2 {
+text-align: center;
+margin-bottom: 30px;
+}
+
+/* GRID */
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 20px;
+}
+
+/* CARD */
+.card {
+background: white;
+border-radius: 12px;
+padding: 15px;
+box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+transition: 0.3s;
+}
+
+.card:hover {
+transform: translateY(-5px);
+}
+
+.card h3 {
+margin-top: 0;
+}
+
+.tag {
+display: inline-block;
+padding: 5px 10px;
+background: #eee;
+border-radius: 6px;
+font-size: 12px;
+margin-top: 8px;
+}
+
+.price {
+color: green;
+font-size: 20px;
+font-weight: bold;
+margin-top: 10px;
+}
+
+/* CONTACT */
+.contact {
+background: #0f2d4a;
+color: white;
+text-align: center;
+padding: 40px 20px;
+}
+
+input, textarea {
+width: 90%;
+max-width: 400px;
+padding: 10px;
+margin: 6px 0;
+border-radius: 6px;
+border: none;
+}
+
+button {
+padding: 10px 20px;
+background: #ffb400;
+border: none;
+border-radius: 6px;
+font-weight: bold;
+cursor: pointer;
+}
+
+footer {
+text-align: center;
+padding: 15px;
+background: #111;
+color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🏡 MobilHome Market France</h1>
+<p>Vente de mobil-homes neufs et occasions</p>
+<a class="btn" href="#catalogue">Voir les offres</a>
+</header>
+
+<section class="section" id="catalogue">
+<h2>🔥 Nos mobil-homes</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>IRM Azalée 2026</h3>
+<span class="tag">Neuf</span>
+<p>2 chambres - design moderne</p>
+<p class="price">42 000 €</p>
+</div>
+
+<div class="card">
+<h3>Louisiane Grand Large</h3>
+<span class="tag">Neuf</span>
+<p>3 chambres - familial</p>
+<p class="price">37 900 €</p>
+</div>
+
+<div class="card">
+<h3>O’Hara 844</h3>
+<span class="tag">Premium</span>
+<p>Terrasse + confort moderne</p>
+<p class="price">41 700 €</p>
+</div>
+
+<div class="card">
+<h3>IRM Jasmin</h3>
+<span class="tag">Neuf</span>
+<p>Finition haut de gamme</p>
+<p class="price">55 200 €</p>
+</div>
+
+<div class="card">
+<h3>Swift Soleil</h3>
+<span class="tag">Occasion</span>
+<p>Bon état général</p>
+<p class="price">25 500 €</p>
+</div>
+
+<div class="card">
+<h3>Sun Living XL</h3>
+<span class="tag">Premium</span>
+<p>Grand espace 6 couchages</p>
+<p class="price">67 900 €</p>
+</div>
+
+</div>
+</section>
+
+<section class="contact">
+<h2>📩 Contact</h2>
+<p>Intéressé ? Envoie un message</p>
+
+<form>
+<input type="text" placeholder="Nom">
+<br>
+<input type="email" placeholder="Email">
+<br>
+<textarea rows="4" placeholder="Message"></textarea>
+<br>
+<button type="button">Envoyer</button>
+</form>
+</section>
+
+<footer>
+© 2026 MobilHome Market France
+</footer>
+
+</body>
+</html>
